@@ -1,36 +1,54 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+#  Dashboard Prototype
 
-## Getting Started
+## Research
+As part of the assessment, I reviewed several modern AI-driven dashboards and UI platforms.  
+Key references included:
+- **ChatGPT Web UI** – clean header and sidebar navigation for quick access.  
+- **Notion Sidebar** – structured sidebar for easy navigation.  
+- **Vercel Dashboard** – simple dropdowns and responsive grid-based design.
+- **LinkedIn Header** – professional header layout with profile navigation.  
 
-First, run the development server:
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+From these, I extracted four core features for my prototype:  
+1. **Header** – header with profile and notification elements.  
+2. **Sidebar** – collapsible menu for quick access to sections.  
+3. **Dashboard Layout** – grid-based structure for cards/content.  
+4. **Dropdown** – simple and reusable UI control.  
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Design
+- **Mockup Tool**: Figma was used to sketch the header, sidebar, and dashboard layout.  
+- **Tailwind Mapping**:  
+  - Header → `flex`, `justify-between`, `items-center`, `px-6`.  
+  - Sidebar → `w-64`, `h-screen`, `bg-white`, `flex`, `flex-col`.  
+  - Dashboard layout → `grid`, `flex-1`, `gap-4`, `p-4`.  
+  - Dropdown → `mt-1`, `space-y-2`.  
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+🔗 **Figma Mockup Link**: [Figma Link](https://www.figma.com/design/vZQhDanukP5nKsUaeYJCmh/Untitled?node-id=2002-2&t=f1VtVyp0x48rqH8R-0)
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+## Development
+- **Framework**: Next.js + TypeScript (strict mode enabled).  
+- **Styling**: Tailwind CSS for fast prototyping and consistent design system.  
+- **Componentization**:  
+  - `Header.tsx` – top navigation.  
+  - `Sidebar.tsx` – collapsible navigation.  
+  - `DashboardLayout.tsx` – main content grid.  
+  - `Dropdown.tsx` – reusable dropdown menu.  
+- **Assets**: Icons and images placed under `/assets/` for easy access.  
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Known Limitations
+- Sidebar is static and not yet fully collapsible.  
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+## Deliverables
+- **Deployed Prototype URL**: [https://dashboard-design-7nb8je0od-gayathri-devi-ps-projects.vercel.app/] 
+- **GitHub Repository**: [https://github.com/Gayathridevi8/Dashboard-Design]
+- **Figma/XD File Link**: [https://www.figma.com/design/vZQhDanukP5nKsUaeYJCmh/Untitled?node-id=2002-2&t=aeLurLVeaLgwh9SJ-0]
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+
